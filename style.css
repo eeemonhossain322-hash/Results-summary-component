@@ -1,0 +1,201 @@
+@import url("https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Hanken Grotesk", sans-serif;
+}
+:root {
+  /* Primary Colors */
+  /* --light-red: hsl(0, 100%, 67%);
+  --orange-yellow: hsl(39, 100%, 56%);
+  --green-teal: hsl(166, 100%, 37%);
+  --cobalt-blue: hsl(234, 85%, 45%); */
+
+  /* Gradients */
+  /* --light-slate-blue: hsl(252, 100%, 67%);
+  --light-royal-blue: hsl(241, 81%, 54%);
+  --violet-blue: hsla(256, 72%, 46%, 1);
+  --persian-blue: hsla(241, 72%, 46%, 0); */
+
+  /* Neutral Colors */
+  /* --white: hsl(0, 0%, 100%);
+  --pale-blue: hsl(221, 100%, 96%);
+  --light-lavender: hsl(241, 81%, 85%);
+  --dark-gray-blue: hsl(224, 30%, 27%); */
+}
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 100vh;
+  background-color: hsl(221, 100%, 96%);
+  /* background:
+    linear-gradient(rgba(255, 0, 0, 0.9), rgba(255, 0, 0, 0.4)),
+    url(design/mobile-design.jpg); **img add kora jay evabe** */
+  /* background: repeating-linear-gradient(
+    -45deg,
+    rgb(255, 0, 0) 0px 50px,
+    rgb(255, 242, 4) 50px 80px,
+    rgb(83, 251, 145) 80px 100px,
+    rgb(0, 255, 242) 100px 
+  ); */
+}
+.wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* background-color: antiquewhite; */
+  width: 600px;
+  background-color: white;
+}
+.card-1 {
+  background: linear-gradient(hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+  border-radius: 25px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  padding: 20px 20px;
+  text-align: center;
+}
+.card-1 h3 {
+  color: hsl(222, 100%, 90%);
+  font-size: 15px;
+  font-weight: 400;
+  margin-top: 10px;
+}
+.result {
+  height: 150px;
+  width: 150px;
+  background: linear-gradient(hsla(256, 72%, 46%, 1), hsla(241, 72%, 46%, 0));
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  border-radius: 50%;
+}
+.percent {
+  color: hsl(0, 0%, 100%);
+  font-size: 55px;
+  font-weight: 750;
+}
+.total {
+  color: hsl(242, 23%, 70%);
+  font-size: 12px;
+}
+.opinion {
+  color: white;
+}
+.about {
+  color: white;
+  font-size: 14px;
+  /* padding: 0 20px; */
+  line-height: 1.4;
+  max-width: 200px;
+}
+.card-2 {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  /* height: 100%; */
+  background-color: hsl(0, 0%, 100%);
+  padding: 10px 20px;
+  border-radius: 25px;
+  width: 300px;
+  background-color: hsl(0, 0%, 100%);
+}
+.card-2 h3 {
+  color: hsl(224, 30%, 27%);
+  /* margin-top: -60px; */
+}
+ul li {
+  list-style: none;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+li:nth-child(1) {
+  color: hsl(0, 100%, 67%);
+  background-color: hsla(0, 100%, 67%, 0.1);
+  /* margin-top: 0px; */
+  border-radius: 25px;
+}
+li:nth-child(2) {
+  color: hsl(39, 100%, 56%);
+  background-color: hsla(39, 100%, 56%, 0.1);
+  margin-top: 15px;
+  border-radius: 10px;
+}
+li:nth-child(3) {
+  color: hsl(166, 100%, 37%);
+  background-color: hsla(166, 100%, 37%, 0.1);
+  margin-top: 15px;
+  border-radius: 10px;
+}
+li:nth-child(4) {
+  color: hsl(234, 85%, 45%);
+  background-color: hsla(234, 85%, 45%, 0.1);
+  margin-top: 15px;
+  /* margin-bottom: 30px;  */
+  border-radius: 10px;
+}
+li .score {
+  color: hsla(224, 30%, 27%, 0.5);
+  display: flex;
+  margin-left: auto;
+}
+li .score .bold-score {
+  color: hsl(224, 30%, 27%);
+  font-weight: 800;
+}
+.card-2 button {
+  display: block;
+  /* margin-bottom: -30px;  */
+   width: 100%;
+  padding: 10px 90px;
+  border-radius: 20px;
+  background-color: hsl(224, 30%, 27%);
+  color: white;
+}
+/* .card-2 button:hover {
+  background: linear-gradient(var(--light-slate-blue), var(--light-royal-blue));
+} */
+
+@media (max-width: 600px) {
+  body {
+    display: flex;
+    align-items: flex-start;
+    
+    /* height: 100vh; */
+  }
+  .wrapper {
+    display: flex;
+    flex-direction: column;
+    /* align-items: stretch; */
+    /* min-height: 100vh; */
+    /* width: 100%; */
+    /* height: 100vh; */
+    /* width: 100%; */
+  }
+  .card-1 {
+    width: 100%;
+    padding: 25px 40px 35px;
+    border-radius: 0 0 25px 25px;
+  }
+  .card-2 {
+    width: 100%;
+    display: flex;
+    padding: 25px 30px 35px;
+    
+  }
+  /* .card-2 button{
+    flex-grow: 1;
+    display: block;
+    display: flex;
+    align-items: center;
+  } */
+}
